@@ -7,8 +7,6 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@akshittiwari/toran"><img alt="npm version" src="https://img.shields.io/npm/v/@akshittiwari/toran?style=flat-square&labelColor=17160f&color=d97a0e"></a>
-  <a href="https://www.npmjs.com/package/@akshittiwari/toran"><img alt="npm downloads per month" src="https://img.shields.io/npm/dm/@akshittiwari/toran?style=flat-square&labelColor=17160f&color=d97a0e"></a>
-  <a href="https://bundlephobia.com/package/@akshittiwari/toran"><img alt="minified and gzipped size" src="https://img.shields.io/bundlephobia/minzip/@akshittiwari/toran?style=flat-square&labelColor=17160f&color=d97a0e&label=min%2Bgzip"></a>
   <a href="https://github.com/AkshitTiwarii/toran/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-d97a0e?style=flat-square&labelColor=17160f"></a>
   <a href="https://github.com/AkshitTiwarii/toran/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-d97a0e?style=flat-square&labelColor=17160f&logo=typescript&logoColor=white"></a>
   <a href="https://github.com/AkshitTiwarii/toran/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/toran?style=flat-square&labelColor=17160f&color=d97a0e"></a>
