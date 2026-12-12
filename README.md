@@ -8,7 +8,7 @@
 A toran is the garland of marigolds and mango leaves that hangs over a doorway in India on festival days. This library is the same idea for a website. You add one line, and the page puts up the right decoration on the right day and takes it down again afterwards.
 
 ```js
-import toran from 'toran';
+import toran from '@akshittiwari/toran';
 
 toran();
 ```
@@ -29,13 +29,13 @@ Everything is drawn in code. There are no image files, no fonts and no dependenc
 ## Install
 
 ```sh
-npm install toran
+npm install @akshittiwari/toran
 ```
 
 Or load it from a CDN. This build also registers the web components.
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/toran/dist/toran.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@akshittiwari/toran/dist/toran.min.js"></script>
 <script>toran()</script>
 ```
 
@@ -84,7 +84,7 @@ toran.dates('eid-al-fitr', 2033);     // two entries, because Eid falls twice th
 The calendar works without a browser, so you can use it on a server or in a build script.
 
 ```js
-import { today, when } from 'toran/calendar';
+import { today, when } from '@akshittiwari/toran/calendar';
 ```
 
 ### Add an occasion of your own
@@ -115,7 +115,7 @@ Trims move with CSS only. If you render one on a server, include `toran.css` onc
 
 ```jsx
 // React
-import { Toran, ToranEffect, Ornament, useToran } from 'toran/react';
+import { Toran, ToranEffect, Ornament, useToran } from '@akshittiwari/toran/react';
 
 <Toran region="in" />                         // the whole page, by date
 <ToranEffect name="snow"><Hero /></ToranEffect> // only the box around its children
@@ -125,7 +125,7 @@ import { Toran, ToranEffect, Ornament, useToran } from 'toran/react';
 ```vue
 <!-- Vue 3 -->
 <script setup>
-import { Toran, ToranEffect } from 'toran/vue';
+import { Toran, ToranEffect } from '@akshittiwari/toran/vue';
 </script>
 <template>
   <Toran region="in" @change="(o) => (occasion = o)" />
@@ -135,7 +135,7 @@ import { Toran, ToranEffect } from 'toran/vue';
 ```svelte
 <!-- Svelte -->
 <script>
-  import { season, effect } from 'toran/svelte';
+  import { season, effect } from '@akshittiwari/toran/svelte';
 </script>
 <section use:season={{ region: 'in' }}>...</section>
 <section use:effect={'fireflies'}>...</section>
@@ -143,7 +143,7 @@ import { Toran, ToranEffect } from 'toran/vue';
 
 ```html
 <!-- Web components -->
-<script type="module">import 'toran/element';</script>
+<script type="module">import '@akshittiwari/toran/element';</script>
 <toran-season page region="in"></toran-season>
 <toran-effect name="snow string-lights"><div class="card">...</div></toran-effect>
 ```
@@ -173,14 +173,14 @@ import { Toran, ToranEffect } from 'toran/vue';
 ## The command line
 
 ```sh
-npx toran today --region in
-npx toran next 10 --region in
-npx toran when diwali 2027
-npx toran year 2027 --region in
-npx toran ics 2027 --region in > festivals.ics
-npx toran ornament diya --size 128 > diya.svg
-npx toran trim toran --width 1600 > toran.svg
-npx toran list effects
+npx @akshittiwari/toran today --region in
+npx @akshittiwari/toran next 10 --region in
+npx @akshittiwari/toran when diwali 2027
+npx @akshittiwari/toran year 2027 --region in
+npx @akshittiwari/toran ics 2027 --region in > festivals.ics
+npx @akshittiwari/toran ornament diya --size 128 > diya.svg
+npx @akshittiwari/toran trim toran --width 1600 > toran.svg
+npx @akshittiwari/toran list effects
 ```
 
 ## Good manners

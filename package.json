@@ -1,5 +1,5 @@
 {
-  "name": "toran",
+  "name": "@akshittiwari/toran",
   "version": "0.1.0",
   "description": "Decorations that know the calendar. Snow, lamps, fireworks, garlands and 350 more pieces that switch on by date, with a festival calendar for India and the world.",
   "keywords": [
@@ -32,6 +32,9 @@
   "homepage": "https://github.com/AkshitTiwarii/toran#readme",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/toran/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "type": "module",
   "main": "./src/index.js",
