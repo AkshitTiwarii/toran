@@ -1,0 +1,64 @@
+# @akshittiwari/toran
+
+> Decorate a page for the occasion on today’s calendar.
+
+Zero direct runtime dependencies. Peers: react >=17 (optional), vue >=3 (optional), svelte >=3 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: @akshittiwari/toran/react, @akshittiwari/toran/vue, @akshittiwari/toran/svelte, @akshittiwari/toran/element.
+
+## Install
+
+```sh
+npm install @akshittiwari/toran
+```
+
+## Quick start
+
+```js
+import toran from '@akshittiwari/toran';
+const decorations = toran();
+```
+
+## API
+
+```ts
+export function toran(options?: ToranOptions): Handle
+export interface ToranOptions extends CalendarOptions, LayerOptions {
+  max?: number;
+  dismissible?: boolean | string;
+  greet?: boolean | number;
+  onChange?: (occasion: OccasionToday | null, handle: Handle) => void;
+}
+export interface LayerOptions {
+  target?: Element | string;
+  density?: number;
+  speed?: number;
+  wind?: number;
+  tone?: Tone | 'auto';
+  layer?: 'front' | 'back';
+  zIndex?: number;
+  trimScale?: number;
+  maxDpr?: number;
+  colors?: Record<string, string>;
+  interactive?: boolean;
+  respectReducedMotion?: boolean;
+  onStop?: () => void;
+}
+export interface CalendarOptions {
+  region?: Region;
+  date?: Date | string;
+  kinds?: Kind[] | 'all';
+  occasions?: string[];
+  exclude?: string[];
+  only?: string[];
+  hemisphere?: 'north' | 'south';
+}
+```
+
+See ./types/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://toran.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/toran)
+- [Akshit Tiwari](https://akshittiwari.cv)

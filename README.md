@@ -1,17 +1,25 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Toran. Decorations that know the calendar." width="100%">
-  </picture>
-</p>
+[![npm](https://img.shields.io/npm/v/@akshittiwari/toran?style=flat-square)](https://www.npmjs.com/package/@akshittiwari/toran) [![Weekly downloads](https://img.shields.io/npm/dw/@akshittiwari/toran?style=flat-square)](https://www.npmjs.com/package/@akshittiwari/toran) [![Bundle size](https://img.shields.io/bundlephobia/minzip/@akshittiwari/toran?style=flat-square)](https://bundlephobia.com/package/@akshittiwari/toran) [![Direct dependencies](https://img.shields.io/badge/dependencies-0-238636?style=flat-square)](https://www.npmjs.com/package/@akshittiwari/toran?activeTab=dependencies) [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/AkshitTiwarii/toran/blob/main/LICENSE) [![GitHub stars](https://img.shields.io/github/stars/AkshitTiwarii/toran?style=flat-square)](https://github.com/AkshitTiwarii/toran/stargazers)
+
+# Toran
+
+Decorate a page for the occasion on today’s calendar.
+
+**[Try the live playground](https://toran.akshittiwari.cv)** · [Akshit Tiwari](https://akshittiwari.cv)
+
+```sh
+npm install @akshittiwari/toran
+```
+
+```js
+import toran from '@akshittiwari/toran';
+const decorations = toran();
+```
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@akshittiwari/toran"><img alt="npm version" src="https://img.shields.io/npm/v/@akshittiwari/toran?style=flat-square&labelColor=17160f&color=d97a0e"></a>
-  <a href="https://github.com/AkshitTiwarii/toran/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-d97a0e?style=flat-square&labelColor=17160f"></a>
-  <a href="https://github.com/AkshitTiwarii/toran/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-d97a0e?style=flat-square&labelColor=17160f&logo=typescript&logoColor=white"></a>
-  <a href="https://github.com/AkshitTiwarii/toran/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/toran?style=flat-square&labelColor=17160f&color=d97a0e"></a>
-  <a href="https://github.com/AkshitTiwarii/toran/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/toran?style=flat-square&labelColor=17160f&color=d97a0e&logo=github&logoColor=white"></a>
-  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-d97a0e?style=flat-square&labelColor=17160f&logo=githubsponsors&logoColor=white"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkshitTiwarii/toran/main/assets/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/AkshitTiwarii/toran/main/assets/banner-light.svg" alt="Toran. Decorations that know the calendar." width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -232,3 +240,11 @@ If Toran dresses up your site for a festival, you can support the work by [spons
 ## Licence
 
 MIT. Made by [Akshit Tiwari](https://akshittiwari.cv). If you like hand-drawn stickers, [Doodlekit](https://www.npmjs.com/package/@akshittiwari/doodlekit) is the sister project.
+
+## More Open-Source Libraries by Akshit Tiwari
+
+[Pocket Worlds](https://pocketworld.akshittiwari.cv) · [Presence](https://presence.akshittiwari.cv) · [Blinkkin](https://blinkkin.akshittiwari.cv) · [Doodlekit](https://doodlekit.akshittiwari.cv)  
+[Chartcoal](https://chartcoal.akshittiwari.cv) · [Decoupage](https://decoupage.akshittiwari.cv) · [Holofoil](https://holofoil.akshittiwari.cv) · [Keyart](https://keyart.akshittiwari.cv)  
+[Lunetta](https://lunetta.akshittiwari.cv) · [Partenza](https://partenza.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv)
+
+[Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/toran) or follow [@akshittiwarii](https://x.com/akshittiwarii).

@@ -1,35 +1,31 @@
 {
   "name": "@akshittiwari/toran",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Decorations that know the calendar. Snow, lamps, fireworks, garlands and 350 more pieces that switch on by date, with a festival calendar for India and the world.",
   "keywords": [
-    "seasonal",
-    "festival",
-    "decorations",
-    "snow",
-    "snowfall",
-    "fireworks",
+    "holidays",
     "confetti",
-    "diwali",
-    "holi",
-    "christmas",
-    "halloween",
-    "holiday",
+    "seasonal",
+    "decorations",
     "calendar",
-    "canvas",
-    "svg",
+    "animation",
     "react",
     "vue",
     "svelte",
-    "web-component"
+    "zero-dependency",
+    "akshittiwari"
   ],
   "license": "MIT",
-  "author": "Akshit Tiwari (https://akshittiwari.cv)",
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/toran.git"
   },
-  "homepage": "https://github.com/AkshitTiwarii/toran#readme",
+  "homepage": "https://toran.akshittiwari.cv",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/toran/issues"
   },
@@ -78,7 +74,8 @@
     "bin",
     "types",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "llms.txt"
   ],
   "sideEffects": [
     "./src/element.js",
@@ -110,5 +107,15 @@
   },
   "engines": {
     "node": ">=18"
-  }
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
 }

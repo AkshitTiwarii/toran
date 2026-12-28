@@ -7,7 +7,7 @@ import { SHELL_TYPES, moonPhase } from './engine.js';
 import { today, upcoming, when, dates, define, undefine, place, findOccasion, allOccasions } from './calendar.js';
 import { Layer, layers, sortScene, hasDOM, toneOf } from './runtime.js';
 
-export const version = '0.1.0';
+export const version = '0.1.1';
 
 const KEY = 'toran:hidden';
 const hidden = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
@@ -56,6 +56,10 @@ export function occasion(id, opts = {}) {
 
 // The main call. It looks at the date and the visitor's region, and dresses the page if an occasion is on.
 // It checks again after midnight, so a tab left open overnight changes with the day.
+/** Decorate a page for the occasion on today’s calendar.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function toran(opts = {}) {
   let layer = null, key = null, timer = 0, stopped = false;
   const out = {

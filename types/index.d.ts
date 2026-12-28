@@ -160,5 +160,9 @@ export interface Toran {
   occasions: Occasion[];
   shells: string[];
 }
+/** Decorate a page for the occasion on today’s calendar.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export const toran: Toran;
 export default toran;
