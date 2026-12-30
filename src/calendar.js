@@ -1,3 +1,4 @@
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // The calendar: which occasions are on for a day and a place, what comes next, and when a festival falls.
 // Nothing here touches the page, so it runs the same in a browser, on a server and in the command line.
 import { OCCASIONS } from './occasions.js';

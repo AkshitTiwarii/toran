@@ -1,3 +1,4 @@
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // Vue 3 bindings: two components, one ornament component and a composable.
 import { defineComponent, h, onMounted, onBeforeUnmount, ref, watch } from 'vue';
 import { toran, play, occasion as dress } from './index.js';

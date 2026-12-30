@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // The command line: ask the calendar a question, or save an ornament or a trim as an SVG file.
 import { today, upcoming, dates, findOccasion, allOccasions } from '../src/calendar.js';
 import { EFFECTS } from '../src/effects.js';

@@ -1,3 +1,4 @@
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // The trims: garlands, lights and edges that hang on the page itself instead of moving across it.
 // Every trim is a function of the width it has to cover, and returns plain SVG, so it also works on a server.
 import { ornamentMap, ornamentInner } from './ornaments.js';

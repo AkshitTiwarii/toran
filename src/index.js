@@ -1,3 +1,4 @@
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // Toran: decorations that know the calendar. Call toran() once and the page wears the right thing on the right day.
 import { EFFECTS, effectMap } from './effects.js';
 import { ORNAMENTS, ornament } from './ornaments.js';

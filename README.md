@@ -248,3 +248,29 @@ MIT. Made by [Akshit Tiwari](https://akshittiwari.cv). If you like hand-drawn st
 [Lunetta](https://lunetta.akshittiwari.cv) · [Partenza](https://partenza.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv)
 
 [Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/toran) or follow [@akshittiwarii](https://x.com/akshittiwarii).
+
+[Canonical documentation](https://akshittiwari.cv/libraries/toran) · [Community showcase](https://akshittiwari.cv/showcase)
+
+## Attribution (Optional)
+
+Visible credit is off by default. No backlink is required. Keep the MIT notice when redistributing code.
+
+Import the helper only if needed. Give the host `position: relative` and enough room in the lower right.
+
+```js
+import { createCredit } from '@akshittiwari/toran/credit'
+const credit = createCredit({ showCredit: true })
+if (credit) host.append(credit)
+// On unmount
+credit?.remove()
+```
+
+## Colophon / Credit Snippet
+
+```md
+Built with [Toran](https://akshittiwari.cv/libraries/toran)
+```
+
+```html
+Built with <a href="https://akshittiwari.cv/libraries/toran">Toran</a>
+```

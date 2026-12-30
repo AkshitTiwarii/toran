@@ -1,3 +1,4 @@
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // The ornaments: small drawings that the effects scatter, hang and line up.
 // Every ornament is drawn in a 32 by 32 box and is made of layers. A layer is
 //   [slot, path]                          a filled shape

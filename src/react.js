@@ -1,3 +1,4 @@
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // React bindings. They are thin on purpose: the library does the work, these start and stop it with the component.
 import { createElement, useEffect, useRef, useState } from 'react';
 import { toran, play, occasion as dress, today as todayList } from './index.js';

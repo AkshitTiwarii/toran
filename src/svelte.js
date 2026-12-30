@@ -1,3 +1,4 @@
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // Svelte actions. They work in Svelte 3, 4 and 5 because an action is only a function.
 //   <div use:season>            dresses the box by date
 //   <div use:effect={'snow'}>   plays effects and trims whatever the date

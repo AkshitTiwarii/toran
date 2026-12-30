@@ -19,13 +19,13 @@
   "author": {
     "name": "Akshit Tiwari",
     "email": "akshittiwari29@gmail.com",
-    "url": "https://akshittiwari.cv"
+    "url": "https://akshittiwari.cv/libraries/toran"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/toran.git"
   },
-  "homepage": "https://toran.akshittiwari.cv",
+  "homepage": "https://akshittiwari.cv/libraries/toran",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/toran/issues"
   },
@@ -66,7 +66,11 @@
     "./ornaments": "./src/ornaments.js",
     "./trims": "./src/trims.js",
     "./min": "./dist/toran.min.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./credit": {
+      "types": "./credit.d.mts",
+      "default": "./credit.mjs"
+    }
   },
   "files": [
     "src",
@@ -75,7 +79,9 @@
     "types",
     "README.md",
     "LICENSE",
-    "llms.txt"
+    "llms.txt",
+    "credit.mjs",
+    "credit.d.mts"
   ],
   "sideEffects": [
     "./src/element.js",
@@ -115,7 +121,7 @@
     },
     {
       "type": "individual",
-      "url": "https://akshittiwari.cv"
+      "url": "https://akshittiwari.cv/libraries/toran"
     }
   ]
 }

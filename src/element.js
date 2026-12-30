@@ -1,3 +1,4 @@
+/*! @akshittiwari/toran v0.1.1 | MIT License | https://akshittiwari.cv */
 // Web components, for pages with no framework at all.
 //   <toran-season></toran-season> dresses the box it wraps, or the whole page when it has the "page" attribute.
 //   <toran-effect name="snow string-lights"></toran-effect> plays named effects and trims.

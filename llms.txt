@@ -62,3 +62,5 @@ See ./types/index.d.ts for referenced types and overloads.
 - [Playground and docs](https://toran.akshittiwari.cv)
 - [GitHub](https://github.com/AkshitTiwarii/toran)
 - [Akshit Tiwari](https://akshittiwari.cv)
+
+[Canonical documentation](https://akshittiwari.cv/libraries/toran) · [Community showcase](https://akshittiwari.cv/showcase)
